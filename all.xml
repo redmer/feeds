@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://redmer.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-11-30T05:37:15.814Z</updated>
+    <updated>2026-11-30T17:36:04.178Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <entry>
         <title type="html"><![CDATA[The Quiet Revolution in AI Memory (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/the-quiet-revolution-in-ai-memory</id>
         <link href="https://www.knowledge-graph-guys.com/blog/the-quiet-revolution-in-ai-memory"/>
-        <updated>2026-02-04T05:48:54.572Z</updated>
+        <updated>2026-11-30T17:35:57.376Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -94,7 +94,7 @@
         <title type="html"><![CDATA[The Swiss Cheese Problem: Why AI Agents Need Symbolic Backbone (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/the-swiss-cheese-problem-why-ai-agents-need-symbolic-backbone</id>
         <link href="https://www.knowledge-graph-guys.com/blog/the-swiss-cheese-problem-why-ai-agents-need-symbolic-backbone"/>
-        <updated>2025-10-21T15:09:15.262Z</updated>
+        <updated>2026-11-30T17:35:57.378Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -176,7 +176,7 @@
         <title type="html"><![CDATA[Why Early Knowledge Graph Adopters Will Win the AI Race (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/why-early-knowledge-graph-adopters-will-win-the-ai-race</id>
         <link href="https://www.knowledge-graph-guys.com/blog/why-early-knowledge-graph-adopters-will-win-the-ai-race"/>
-        <updated>2025-10-21T15:09:15.264Z</updated>
+        <updated>2026-11-30T17:35:57.380Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -258,7 +258,7 @@
         <title type="html"><![CDATA[Spec-First Development: Why LLMs Thrive on Structure, Not Vibes (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/vibes-vs-spec-first-development</id>
         <link href="https://www.knowledge-graph-guys.com/blog/vibes-vs-spec-first-development"/>
-        <updated>2025-10-21T15:09:15.265Z</updated>
+        <updated>2026-11-30T17:35:57.381Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -340,7 +340,7 @@
         <title type="html"><![CDATA[Context Rot: Why Bigger Context Windows Aren’t the Answer for Retrieval (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/context-rot</id>
         <link href="https://www.knowledge-graph-guys.com/blog/context-rot"/>
-        <updated>2025-10-21T15:09:15.270Z</updated>
+        <updated>2026-11-30T17:35:57.382Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -422,7 +422,7 @@
         <title type="html"><![CDATA[The GenAI Divide: Why 95% of Enterprise AI Pilots Fail (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/the-genai-divide-why-95-of-enterprise-ai-pilots-fail</id>
         <link href="https://www.knowledge-graph-guys.com/blog/the-genai-divide-why-95-of-enterprise-ai-pilots-fail"/>
-        <updated>2025-10-21T15:09:15.270Z</updated>
+        <updated>2026-11-30T17:35:57.383Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -504,7 +504,7 @@
         <title type="html"><![CDATA[Integration Isn’t Optional: Why AI-Ready Data Needs URIs and Ontologies (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/integration-isnt-optional-why-ai-ready-data-needs-uris-and-ontologies</id>
         <link href="https://www.knowledge-graph-guys.com/blog/integration-isnt-optional-why-ai-ready-data-needs-uris-and-ontologies"/>
-        <updated>2025-10-21T15:09:15.271Z</updated>
+        <updated>2026-11-30T17:35:57.384Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -586,7 +586,7 @@
         <title type="html"><![CDATA[Walmart’s SuperAgents: Why Semantics and Knowledge Graphs Are the Real Foundation (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/walmarts-superagents-why-semantics-and-knowledge-graphs-are-the-real-foundation</id>
         <link href="https://www.knowledge-graph-guys.com/blog/walmarts-superagents-why-semantics-and-knowledge-graphs-are-the-real-foundation"/>
-        <updated>2025-10-21T15:09:15.273Z</updated>
+        <updated>2026-11-30T17:35:57.385Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -668,7 +668,7 @@
         <title type="html"><![CDATA[Revisiting the Neural-Symbolic Loop: GPT-5 and Ontologies in Tandem (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/revisiting-the-neural-symbolic-loop-gpt-5-and-ontologies-in-tandem</id>
         <link href="https://www.knowledge-graph-guys.com/blog/revisiting-the-neural-symbolic-loop-gpt-5-and-ontologies-in-tandem"/>
-        <updated>2025-10-21T15:09:15.275Z</updated>
+        <updated>2026-11-30T17:35:57.386Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -750,7 +750,7 @@
         <title type="html"><![CDATA[From Tables to Meaning: Building True Data Products with Ontologies (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/from-tables-to-meaning</id>
         <link href="https://www.knowledge-graph-guys.com/blog/from-tables-to-meaning"/>
-        <updated>2025-10-21T15:09:15.276Z</updated>
+        <updated>2026-11-30T17:35:57.387Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -832,7 +832,7 @@
         <title type="html"><![CDATA[Semantics Is Meaning: The Hidden Structure That Makes You Unique (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/semantics-is-meaning-the-hidden-structure-that-makes-you-unique</id>
         <link href="https://www.knowledge-graph-guys.com/blog/semantics-is-meaning-the-hidden-structure-that-makes-you-unique"/>
-        <updated>2025-10-21T15:09:15.279Z</updated>
+        <updated>2026-11-30T17:35:57.389Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -914,7 +914,7 @@
         <title type="html"><![CDATA[From Transduction to Abduction: Building Disciplined Reasoning in AI (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/from-transduction-to-abduction-building-disciplined-reasoning-in-ai</id>
         <link href="https://www.knowledge-graph-guys.com/blog/from-transduction-to-abduction-building-disciplined-reasoning-in-ai"/>
-        <updated>2025-10-21T15:09:15.280Z</updated>
+        <updated>2026-11-30T17:35:57.392Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -996,7 +996,7 @@
         <title type="html"><![CDATA[Fractured Intelligence: Why Order Still Matters in AI (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/fractured-intelligence-why-order-still-matters-in-ai</id>
         <link href="https://www.knowledge-graph-guys.com/blog/fractured-intelligence-why-order-still-matters-in-ai"/>
-        <updated>2025-10-21T15:09:15.282Z</updated>
+        <updated>2026-11-30T17:35:57.394Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -1078,7 +1078,7 @@
         <title type="html"><![CDATA[Co-Creative Intelligence: When AI Agents Help Build Their Own World (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/co-creative-intelligence-when-ai-agents-help-build-their-own-world</id>
         <link href="https://www.knowledge-graph-guys.com/blog/co-creative-intelligence-when-ai-agents-help-build-their-own-world"/>
-        <updated>2025-10-21T15:09:15.283Z</updated>
+        <updated>2026-11-30T17:35:57.395Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -1160,7 +1160,7 @@
         <title type="html"><![CDATA[From Entropy to Intelligence: Redefining Boundaries with Knowledge Graphs (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/from-entropy-to-intelligence-redefining-boundaries-with-knowledge-graphs</id>
         <link href="https://www.knowledge-graph-guys.com/blog/from-entropy-to-intelligence-redefining-boundaries-with-knowledge-graphs"/>
-        <updated>2025-10-21T15:09:15.285Z</updated>
+        <updated>2026-11-30T17:35:57.396Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -1242,7 +1242,7 @@
         <title type="html"><![CDATA[Knowledge Graphs Are Going Mainstream: The New Foundation for AI (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/knowledge-graphs-are-going-mainstream-the-new-foundation-for-ai</id>
         <link href="https://www.knowledge-graph-guys.com/blog/knowledge-graphs-are-going-mainstream-the-new-foundation-for-ai"/>
-        <updated>2025-10-21T15:09:15.287Z</updated>
+        <updated>2026-11-30T17:35:57.398Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -1324,7 +1324,7 @@
         <title type="html"><![CDATA[URLs for Data: The Key to Scalable Data Marketplaces (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/urls-for-data-the-key-to-scalable-data-marketplaces</id>
         <link href="https://www.knowledge-graph-guys.com/blog/urls-for-data-the-key-to-scalable-data-marketplaces"/>
-        <updated>2025-10-21T15:09:15.288Z</updated>
+        <updated>2026-11-30T17:35:57.399Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -1394,7 +1394,7 @@
         <title type="html"><![CDATA[Head of Data & AI: Reversing the Flow of Intelligence (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/head-of-data-amp-ai-reversing-the-flow-of-intelligence</id>
         <link href="https://www.knowledge-graph-guys.com/blog/head-of-data-amp-ai-reversing-the-flow-of-intelligence"/>
-        <updated>2025-10-21T15:09:15.290Z</updated>
+        <updated>2026-11-30T17:35:57.400Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -1476,7 +1476,7 @@
         <title type="html"><![CDATA[Hairball of Hell (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/hairball-of-hell</id>
         <link href="https://www.knowledge-graph-guys.com/blog/hairball-of-hell"/>
-        <updated>2025-10-21T15:09:15.292Z</updated>
+        <updated>2026-11-30T17:35:57.402Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -1546,7 +1546,7 @@
         <title type="html"><![CDATA[Philosophy Eats AI (The Knowledge Graph Guys?)]]></title>
         <id>https://www.knowledge-graph-guys.com/blog/philosophy-eats-ai</id>
         <link href="https://www.knowledge-graph-guys.com/blog/philosophy-eats-ai"/>
-        <updated>2025-10-21T15:09:15.294Z</updated>
+        <updated>2026-11-30T17:35:57.403Z</updated>
         <content type="html"><![CDATA[<div>
       
 
@@ -1628,7 +1628,7 @@
         <title type="html"><![CDATA[26.11.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.11.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.11.200"/>
-        <updated>2026-11-25T17:35:33.826Z</updated>
+        <updated>2026-11-30T17:35:59.821Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-11-25</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -1659,7 +1659,7 @@
         <title type="html"><![CDATA[26.11.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.11.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.11.100"/>
-        <updated>2026-11-11T17:35:16.976Z</updated>
+        <updated>2026-11-30T17:35:59.849Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-11-11</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -1693,7 +1693,7 @@
         <title type="html"><![CDATA[26.10.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.10.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.10.200"/>
-        <updated>2026-10-29T15:53:46.999Z</updated>
+        <updated>2026-11-30T17:35:59.858Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-10-28</p>
 <p>Our documentation has been rewritten. It is organised by what you come to do: tutorials, how-to
 guides, reference and concepts. Start with
@@ -1747,7 +1747,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.10.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.10.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.10.100"/>
-        <updated>2026-10-29T15:53:47.023Z</updated>
+        <updated>2026-11-30T17:35:59.869Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-10-14</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -1799,7 +1799,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.9.300¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.9.300</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.9.300"/>
-        <updated>2026-10-29T15:53:47.034Z</updated>
+        <updated>2026-11-30T17:35:59.881Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-09-30</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -1840,7 +1840,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.9.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.9.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.9.200"/>
-        <updated>2026-10-29T15:53:47.047Z</updated>
+        <updated>2026-11-30T17:35:59.889Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-09-16</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -1862,7 +1862,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.9.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.9.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.9.100"/>
-        <updated>2026-10-29T15:53:47.059Z</updated>
+        <updated>2026-11-30T17:35:59.896Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-09-02</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -1879,7 +1879,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.8.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.8.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.8.200"/>
-        <updated>2026-10-29T15:53:47.068Z</updated>
+        <updated>2026-11-30T17:35:59.904Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-08-19</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -1899,7 +1899,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.8.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.8.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.8.100"/>
-        <updated>2026-10-29T15:53:47.078Z</updated>
+        <updated>2026-11-30T17:35:59.918Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-08-05</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -1919,7 +1919,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.7.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.7.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.7.200"/>
-        <updated>2026-10-29T15:53:47.089Z</updated>
+        <updated>2026-11-30T17:35:59.926Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-07-21</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -1930,7 +1930,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.7.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.7.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.7.100"/>
-        <updated>2026-10-29T15:53:47.100Z</updated>
+        <updated>2026-11-30T17:35:59.935Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-07-06</p>
 <p><strong>Features</strong></p>
 <p>None</p>
@@ -1947,7 +1947,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.6.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.6.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.6.100"/>
-        <updated>2026-10-29T15:53:47.110Z</updated>
+        <updated>2026-11-30T17:36:00.049Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-06-11</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -1972,7 +1972,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.5.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.5.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.5.200"/>
-        <updated>2026-10-29T15:53:47.119Z</updated>
+        <updated>2026-11-30T17:36:00.058Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-05-28</p>
 <p><strong>Features</strong></p>
 <p>none</p>
@@ -1989,7 +1989,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.5.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.5.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.5.100"/>
-        <updated>2026-10-29T15:53:47.131Z</updated>
+        <updated>2026-11-30T17:36:00.071Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-05-14</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -2006,7 +2006,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.4.300¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.4.300</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.4.300"/>
-        <updated>2026-10-29T15:53:47.140Z</updated>
+        <updated>2026-11-30T17:36:00.078Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-04-30</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -2025,7 +2025,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.4.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.4.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.4.200"/>
-        <updated>2026-10-29T15:53:47.153Z</updated>
+        <updated>2026-11-30T17:36:00.086Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-04-16</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -2038,7 +2038,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.4.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.4.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.4.100"/>
-        <updated>2026-10-29T15:53:47.171Z</updated>
+        <updated>2026-11-30T17:36:00.094Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-04-01</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -2055,7 +2055,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.3.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.3.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.3.200"/>
-        <updated>2026-10-29T15:53:47.182Z</updated>
+        <updated>2026-11-30T17:36:00.102Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-03-19</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -2070,7 +2070,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.3.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.3.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.3.100"/>
-        <updated>2026-10-29T15:53:47.193Z</updated>
+        <updated>2026-11-30T17:36:00.109Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-03-04</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -2086,7 +2086,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.2.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.2.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.2.200"/>
-        <updated>2026-10-29T15:53:47.202Z</updated>
+        <updated>2026-11-30T17:36:00.119Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-02-18</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -2826,7 +2826,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.2.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.2.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.2.100"/>
-        <updated>2026-10-29T15:53:47.212Z</updated>
+        <updated>2026-11-30T17:36:00.127Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-02-04</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -2857,7 +2857,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.1.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.1.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.1.200"/>
-        <updated>2026-10-29T15:53:47.224Z</updated>
+        <updated>2026-11-30T17:36:00.135Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-01-21</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -2881,7 +2881,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.1.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.1.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.1.100"/>
-        <updated>2026-10-29T15:53:47.234Z</updated>
+        <updated>2026-11-30T17:36:00.142Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-01-07</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -2895,7 +2895,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.12.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.12.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.12.100"/>
-        <updated>2026-10-29T15:53:47.245Z</updated>
+        <updated>2026-11-30T17:36:00.151Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-12-10</p>
 <p><strong>Features</strong></p>
 <p>None</p>
@@ -2910,7 +2910,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.11.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.11.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.11.200"/>
-        <updated>2026-10-29T15:53:47.254Z</updated>
+        <updated>2026-11-30T17:36:00.160Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-11-27</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -2921,7 +2921,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.11.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.11.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.11.100"/>
-        <updated>2026-10-29T15:53:47.264Z</updated>
+        <updated>2026-11-30T17:36:00.170Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-11-13</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -2933,7 +2933,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.10.300¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.10.300</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.10.300"/>
-        <updated>2026-10-29T15:53:47.275Z</updated>
+        <updated>2026-11-30T17:36:00.184Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-10-29</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -2962,7 +2962,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.10.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.10.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.10.200"/>
-        <updated>2026-10-29T15:53:47.285Z</updated>
+        <updated>2026-11-30T17:36:00.194Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-10-16</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -2982,7 +2982,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.10.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.10.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.10.100"/>
-        <updated>2026-10-29T15:53:47.295Z</updated>
+        <updated>2026-11-30T17:36:00.203Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-10-02</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3001,7 +3001,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.9.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.9.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.9.100"/>
-        <updated>2026-10-29T15:53:47.306Z</updated>
+        <updated>2026-11-30T17:36:00.217Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-09-18</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3023,7 +3023,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.8.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.8.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.8.200"/>
-        <updated>2026-10-29T15:53:47.316Z</updated>
+        <updated>2026-11-30T17:36:00.227Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-08-28</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3054,7 +3054,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.08.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.08.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.08.100"/>
-        <updated>2026-10-29T15:53:47.331Z</updated>
+        <updated>2026-11-30T17:36:00.236Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-08-06</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3075,7 +3075,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.7.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.7.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.7.100"/>
-        <updated>2026-10-29T15:53:47.347Z</updated>
+        <updated>2026-11-30T17:36:00.245Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-07-16</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3102,7 +3102,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.6.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.6.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.6.200"/>
-        <updated>2026-10-29T15:53:47.364Z</updated>
+        <updated>2026-11-30T17:36:00.254Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-06-26</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3120,7 +3120,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.6.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.6.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.6.100"/>
-        <updated>2026-10-29T15:53:47.378Z</updated>
+        <updated>2026-11-30T17:36:00.262Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-06-05</p>
 <p><strong>Issues fixed</strong>
 - <code>#10477</code> Cannot access index information for elasticsearch
@@ -3131,7 +3131,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.5.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.5.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.5.100"/>
-        <updated>2026-10-29T15:53:47.388Z</updated>
+        <updated>2026-11-30T17:36:00.272Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-05-14</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3149,7 +3149,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.4.300¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.4.300</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.4.300"/>
-        <updated>2026-10-29T15:53:47.401Z</updated>
+        <updated>2026-11-30T17:36:00.281Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-04-28</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3167,7 +3167,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.4.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.4.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.4.200"/>
-        <updated>2026-10-29T15:53:47.411Z</updated>
+        <updated>2026-11-30T17:36:00.289Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-04-16</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3184,7 +3184,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.4.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.4.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.4.100"/>
-        <updated>2026-10-29T15:53:47.421Z</updated>
+        <updated>2026-11-30T17:36:00.298Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-04-03</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3205,7 +3205,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.3.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.3.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.3.200"/>
-        <updated>2026-10-29T15:53:47.433Z</updated>
+        <updated>2026-11-30T17:36:00.307Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-03-20</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3231,7 +3231,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.3.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.3.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.3.100"/>
-        <updated>2026-10-29T15:53:47.443Z</updated>
+        <updated>2026-11-30T17:36:00.316Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-03-06</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3255,7 +3255,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.2.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.2.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.2.200"/>
-        <updated>2026-10-29T15:53:47.454Z</updated>
+        <updated>2026-11-30T17:36:00.325Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-02-20</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3279,7 +3279,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.2.100¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.2.100</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.2.100"/>
-        <updated>2026-10-29T15:53:47.465Z</updated>
+        <updated>2026-11-30T17:36:00.334Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-02-06 </p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3292,7 +3292,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.1.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.1.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.1.200"/>
-        <updated>2026-10-29T15:53:47.475Z</updated>
+        <updated>2026-11-30T17:36:00.342Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-01-23</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3314,7 +3314,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[25.01.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#25.01.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#25.01.1"/>
-        <updated>2026-10-29T15:53:47.487Z</updated>
+        <updated>2026-11-30T17:36:00.351Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-01-09</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -3327,7 +3327,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.12.2¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.12.2</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.12.2"/>
-        <updated>2026-10-29T15:53:47.501Z</updated>
+        <updated>2026-11-30T17:36:00.360Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-12-18</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -3339,7 +3339,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.12.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.12.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.12.1"/>
-        <updated>2026-10-29T15:53:47.512Z</updated>
+        <updated>2026-11-30T17:36:00.371Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-12-05</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -3353,7 +3353,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.11.2¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.11.2</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.11.2"/>
-        <updated>2026-10-29T15:53:47.524Z</updated>
+        <updated>2026-11-30T17:36:00.379Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-11-22</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -3365,7 +3365,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.11.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.11.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.11.1"/>
-        <updated>2026-10-29T15:53:47.535Z</updated>
+        <updated>2026-11-30T17:36:00.388Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-11-08</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -3384,7 +3384,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.10.2¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.10.2</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.10.2"/>
-        <updated>2026-10-29T15:53:47.546Z</updated>
+        <updated>2026-11-30T17:36:00.400Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-10-25</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -3399,7 +3399,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.10.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.10.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.10.1"/>
-        <updated>2026-10-29T15:53:47.557Z</updated>
+        <updated>2026-11-30T17:36:00.409Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-10-11</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
@@ -3411,7 +3411,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.09.2¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.09.2</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.09.2"/>
-        <updated>2026-10-29T15:53:47.570Z</updated>
+        <updated>2026-11-30T17:36:00.420Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-09-27</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -3430,7 +3430,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.09.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.09.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.09.1"/>
-        <updated>2026-10-29T15:53:47.586Z</updated>
+        <updated>2026-11-30T17:36:00.431Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">SPARQL-IDE</span>The camera point-of-view can be saved as part of a query, in the geo visualization. This enables more precise use in stories <span class="changelog-issues" title="Issue number, to quote when you contact support">#9535</span></li>
@@ -3449,7 +3449,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.08.2¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.08.2</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.08.2"/>
-        <updated>2026-10-29T15:53:47.605Z</updated>
+        <updated>2026-11-30T17:36:00.440Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li>Added the display name of the user who created a version to the list of query versions <span class="changelog-issues" title="Issue number, to quote when you contact support">#8929</span></li>
@@ -3467,7 +3467,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.08.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.08.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.08.1"/>
-        <updated>2026-10-29T15:53:47.618Z</updated>
+        <updated>2026-11-30T17:36:00.450Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li>Improved navigation of the admin settings pages <span class="changelog-issues" title="Issue number, to quote when you contact support">#9388</span></li>
@@ -3483,7 +3483,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.08.0¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.08.0</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.08.0"/>
-        <updated>2026-10-29T15:53:47.629Z</updated>
+        <updated>2026-11-30T17:36:00.459Z</updated>
         <content type="html"><![CDATA[<p><strong>Issues fixed</strong></p>
 <ul>
 <li>Captions to query visualizations in stories are too wide <span class="changelog-issues" title="Issue number, to quote when you contact support">#9328</span></li>
@@ -3494,7 +3494,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.07.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.07.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.07.1"/>
-        <updated>2026-10-29T15:53:47.643Z</updated>
+        <updated>2026-11-30T17:36:00.471Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">SPARQL-IDE</span>Improved usability of the gallery visualization with customization of keywords <span class="changelog-issues" title="Issue number, to quote when you contact support">#8928</span></li>
@@ -3513,7 +3513,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.07.0¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.07.0</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.07.0"/>
-        <updated>2026-10-29T15:53:47.659Z</updated>
+        <updated>2026-11-30T17:36:00.480Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">Speedy</span>Added support for using SHACL SPARQL functions defined within a dataset <span class="changelog-issues" title="Issue number, to quote when you contact support">#9191</span></li>
@@ -3530,7 +3530,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.06.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.06.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.06.1"/>
-        <updated>2026-10-29T15:53:47.669Z</updated>
+        <updated>2026-11-30T17:36:00.491Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">Speedy</span>Added support for the <code>units</code> vocabulary in the GeoSPARQL functions <code>geof:distance</code> and <code>geof:buffer</code> <span class="changelog-issues" title="Issue number, to quote when you contact support">#9122</span></li>
@@ -3547,7 +3547,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.06.0¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.06.0</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.06.0"/>
-        <updated>2026-10-29T15:53:47.682Z</updated>
+        <updated>2026-11-30T17:36:00.503Z</updated>
         <content type="html"><![CDATA[<p><strong>Issues fixed</strong></p>
 <ul>
 <li><span class="changelog-area">SPARQL-IDE</span>Unused variables are sometimes displayed incorrectly on first load <span class="changelog-issues" title="Issue number, to quote when you contact support">#9212</span></li>
@@ -3558,7 +3558,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.05.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.05.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.05.1"/>
-        <updated>2026-10-29T15:53:47.695Z</updated>
+        <updated>2026-11-30T17:36:00.511Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">SPARQL-IDE</span>Support for a JSON-LD visualization is now more prominent <span class="changelog-issues" title="Issue number, to quote when you contact support">#9081</span></li>
@@ -3573,7 +3573,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.05.0¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.05.0</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.05.0"/>
-        <updated>2026-10-29T15:53:47.709Z</updated>
+        <updated>2026-11-30T17:36:00.519Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">Speedy</span>Added support for <code>geof:buffer</code> GeoSPARQL functions <span class="changelog-issues" title="Issue number, to quote when you contact support">#9063</span></li>
@@ -3588,7 +3588,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.04.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.04.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.04.1"/>
-        <updated>2026-10-29T15:53:47.720Z</updated>
+        <updated>2026-11-30T17:36:00.528Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">SPARQL-IDE</span>Added support for rendering gLTF 3D models <span class="changelog-issues" title="Issue number, to quote when you contact support">#9136</span></li>
@@ -3605,7 +3605,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.04.0¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.04.0</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.04.0"/>
-        <updated>2026-10-29T15:53:47.732Z</updated>
+        <updated>2026-11-30T17:36:00.541Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li>Added a button to display the available keyboard shortcuts for the SPARQL-IDE <span class="changelog-issues" title="Issue number, to quote when you contact support">#9050</span></li>
@@ -3623,7 +3623,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.03.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.03.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.03.1"/>
-        <updated>2026-10-29T15:53:47.743Z</updated>
+        <updated>2026-11-30T17:36:00.549Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li>Added saved query execution status in the TriplyDB administrator view <span class="changelog-issues" title="Issue number, to quote when you contact support">#8580</span></li>
@@ -3646,7 +3646,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.03.0¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.03.0</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.03.0"/>
-        <updated>2026-10-29T15:53:47.754Z</updated>
+        <updated>2026-11-30T17:36:00.559Z</updated>
         <content type="html"><![CDATA[<p><strong>Issues fixed</strong></p>
 <ul>
 <li><span class="changelog-area">SPARQL-IDE</span>Automatically inserted brackets caused syntax errors <span class="changelog-issues" title="Issue number, to quote when you contact support">#8600</span></li>
@@ -3658,7 +3658,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.02.2¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.02.2</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.02.2"/>
-        <updated>2026-10-29T15:53:47.765Z</updated>
+        <updated>2026-11-30T17:36:00.568Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">SPARQL-IDE</span>Show a notification when a SPARQL result set contains unrecognized geographic shapes <span class="changelog-issues" title="Issue number, to quote when you contact support">#8659</span></li>
@@ -3680,7 +3680,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.02.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.02.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.02.1"/>
-        <updated>2026-10-29T15:53:47.776Z</updated>
+        <updated>2026-11-30T17:36:00.577Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li>Support use of the <code>&lt;style&gt;&lt;/style&gt;</code> attribute in markdown and HTML (used in dataset/account/query descriptions, or by the SPARQL  IDE) <span class="changelog-issues" title="Issue number, to quote when you contact support">#8795</span></li>
@@ -3703,7 +3703,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.02.0¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.02.0</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.02.0"/>
-        <updated>2026-10-29T15:53:47.794Z</updated>
+        <updated>2026-11-30T17:36:00.585Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li>Render skolemized IRIs better <span class="changelog-issues" title="Issue number, to quote when you contact support">#7616</span></li>
@@ -3719,7 +3719,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[24.01.0¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#24.01.0</id>
         <link href="https://docs.triply.cc/reference/changelog/#24.01.0"/>
-        <updated>2026-10-29T15:53:47.805Z</updated>
+        <updated>2026-11-30T17:36:00.595Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong>
 - <code>#8502</code> [SPARQL IDE] Add confirmation mechanisms in the browser to avoid the browser rendering too much information. This avoids issues where the browser is rendered unresponsive</p>
 <p><strong>Issues fixed</strong></p>
@@ -3735,7 +3735,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[23.12.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#23.12.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#23.12.1"/>
-        <updated>2026-10-29T15:53:47.815Z</updated>
+        <updated>2026-11-30T17:36:00.604Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li>Add queries overview page for TriplyDB administrators <span class="changelog-issues" title="Issue number, to quote when you contact support">#4209</span>   </li>
@@ -3752,7 +3752,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[23.12.0¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#23.12.0</id>
         <link href="https://docs.triply.cc/reference/changelog/#23.12.0"/>
-        <updated>2026-10-29T15:53:47.825Z</updated>
+        <updated>2026-11-30T17:36:00.612Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">SPARQL IDE</span>Replace the current SPARQL editor with SPARQL IDE. The new SPARQL IDE will be gradually enabled on all TriplyDB deployments. <span class="changelog-issues" title="Issue number, to quote when you contact support">#8224</span><ul>
@@ -3774,7 +3774,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[23.11.1¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#23.11.1</id>
         <link href="https://docs.triply.cc/reference/changelog/#23.11.1"/>
-        <updated>2026-10-29T15:53:47.838Z</updated>
+        <updated>2026-11-30T17:36:00.620Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li>Automatic date detection and indexing in Elasticsearch <span class="changelog-issues" title="Issue number, to quote when you contact support">#8266</span></li>
@@ -3797,7 +3797,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[23.11.0¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#23.11.0</id>
         <link href="https://docs.triply.cc/reference/changelog/#23.11.0"/>
-        <updated>2026-10-29T15:53:47.849Z</updated>
+        <updated>2026-11-30T17:36:00.628Z</updated>
         <content type="html"><![CDATA[<p><strong>Features</strong></p>
 <ul>
 <li>Added quick-actions for changing the saved-query access level from the stories page. These quick-actions are shown when the story access level is incompatible with the saved-query access level (e.g., the story is public, but a saved-query is private) <span class="changelog-issues" title="Issue number, to quote when you contact support">#8324</span></li>
@@ -3816,7 +3816,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.11.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.11.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.11.200"/>
-        <updated>2026-11-25T17:35:36.534Z</updated>
+        <updated>2026-11-30T17:36:02.742Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-11-25</p>
 <ul>
 <li><span class="changelog-breaking">Breaking</span>The SAML identity providers move from <code>auth.saml</code> to <code>adminSettings.saml</code>, and the values schema rejects <code>auth</code>, so a <code>helm upgrade</code> with a values file that still sets it fails. Move every identity provider under <code>adminSettings.saml</code> before upgrading, keeping its key: accounts store the key of the identity provider they signed in with. The <code>node-saml</code> options <code>supportIdpLogout</code>, <code>logoutUrl</code>, <code>audience</code>, <code>wantAuthnResponseSigned</code> and <code>disableRequestedAuthnContext</code> become settings of an identity provider of their own: move them out of its <code>additionalConfig</code> too.</li>
@@ -3829,7 +3829,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.11.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.11.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.11.100"/>
-        <updated>2026-11-11T17:35:19.559Z</updated>
+        <updated>2026-11-30T17:36:02.964Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-11-11</p>
 <ul>
 <li><span class="changelog-breaking">Breaking</span>A new value <code>assets.versionsToKeep</code> (default <code>10</code>) sets how many versions of each asset are kept. An upload that adds a version beyond it removes the oldest, and a nightly job trims existing assets to it, deleting their older versions. On an instance with assets that have more versions, set it higher before upgrading if those versions must stay.</li>
@@ -3857,7 +3857,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.10.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.10.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.10.200"/>
-        <updated>2026-10-29T15:53:50.762Z</updated>
+        <updated>2026-11-30T17:36:02.974Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-10-28</p>
 <ul>
 <li class="preview"><span class="availability-mark availability-preview">Preview</span>The <code>/oauth/register</code> route is removed, from the API and the ingress: AI assistants identify themselves with a Client ID Metadata Document instead of registering. A migration deletes the authorization codes and refresh tokens of registered clients, so every connected assistant asks its user to authorize it once more. The API fetches a client's metadata document through the configured <code>httpProxy</code>.</li>
@@ -3873,7 +3873,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.10.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.10.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.10.100"/>
-        <updated>2026-10-29T15:53:51.029Z</updated>
+        <updated>2026-11-30T17:36:02.985Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-10-14</p>
 <ul>
 <li><span class="changelog-breaking">Breaking</span>The values schema rejects several keys that this chart no longer has, so a <code>helm upgrade</code> with a values file that still sets one fails and names the key. Remove or move them before upgrading:<ul>
@@ -3906,7 +3906,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.9.300¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.9.300</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.9.300"/>
-        <updated>2026-10-29T15:53:51.047Z</updated>
+        <updated>2026-11-30T17:36:02.995Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-09-30</p>
 <ul>
 <li><span class="changelog-breaking">Breaking</span>The values schema rejects a number of <code>api.env</code> entries that the API no longer reads, so a <code>helm upgrade</code> with a values file that still sets one fails and names the key. Remove them before upgrading:<ul>
@@ -3940,7 +3940,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.9.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.9.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.9.200"/>
-        <updated>2026-10-29T15:53:51.059Z</updated>
+        <updated>2026-11-30T17:36:03.003Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-09-16</p>
 <ul>
 <li><code>email.port</code> is now defaulted where the <code>api</code> NetworkPolicy's SMTP egress rule is rendered: <code>465</code> when <code>email.secure</code> is true (the chart default), <code>587</code> otherwise. An unset <code>email.port</code> previously rendered a rule with an empty port and — with <code>email.ip</code> unset — no destination either, which allowed all TCP egress from the API pods to anywhere. If the SMTP server listens on another port, set <code>email.port</code> explicitly, or outgoing mail is blocked at the network layer.</li>
@@ -3954,7 +3954,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.9.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.9.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.9.100"/>
-        <updated>2026-10-29T15:53:51.068Z</updated>
+        <updated>2026-11-30T17:36:03.011Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-09-02</p>
 <ul>
 <li>A preview of the redesign is available. To use it, set <code>console.frontends</code> to <code>["classic", "next"]</code>. See the helm chart documentation for more details. For more information about the configuration options of the next interface, run <code>helm show readme triply/triplydb --version 26.9.100</code></li>
@@ -3966,7 +3966,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.8.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.8.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.8.200"/>
-        <updated>2026-10-29T15:53:51.080Z</updated>
+        <updated>2026-11-30T17:36:03.019Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-08-20</p>
 <ul>
 <li><span class="changelog-breaking">Breaking</span>The private address ranges that the <code>api</code> and service NetworkPolicies exclude from outbound HTTP(S) have been widened: <code>172.16.0.0/20</code> became the full <code>172.16.0.0/12</code>, and the link-local range <code>169.254.0.0/16</code> is now excluded as well. Requests from API, cron job and service pods to hosts in the newly excluded ranges — federated SPARQL endpoints, "download from URL" sources, webhook targets — are now blocked at the network layer. If such hosts are in use, allow them explicitly through <code>networkPolicies.apiAdditionalEgress</code>, or route them through an HTTP proxy (see below). Service pods have no additional-egress value of their own, so for those a proxy is the only route.</li>
@@ -3980,7 +3980,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.8.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.8.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.8.100"/>
-        <updated>2026-10-29T15:53:51.092Z</updated>
+        <updated>2026-11-30T17:36:03.025Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-08-06</p>
 <p>None</p>]]></content>
     </entry>
@@ -3988,7 +3988,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.7.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.7.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.7.200"/>
-        <updated>2026-10-29T15:53:51.101Z</updated>
+        <updated>2026-11-30T17:36:03.032Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-07-21</p>
 <ul>
 <li><code>console.replicas</code> now defaults to <code>2</code> </li>
@@ -3998,7 +3998,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.7.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.7.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.7.100"/>
-        <updated>2026-10-29T15:53:51.112Z</updated>
+        <updated>2026-11-30T17:36:03.039Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-07-06</p>
 <ul>
 <li>New value <code>graphqlDescribeLruCacheSize</code> (default: <code>1000</code>). Independently bounds each of the GraphQL describe route's three in-memory LRU caches (outgoing predicates, incoming predicates, quad lookups). These caches speed up linked-data browsing; raise the value to cache more entries at the cost of memory per API pod.</li>
@@ -4009,7 +4009,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.6.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.6.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.6.100"/>
-        <updated>2026-10-29T15:53:51.121Z</updated>
+        <updated>2026-11-30T17:36:03.046Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-06-11</p>
 <ul>
 <li>Two new values control the query-time vs. index-time trade-off for incremental uploads to existing graphs: <code>indexJobs.mergeRatioThreshold</code> (default: <code>10</code>) and <code>indexJobs.mergeAbsoluteThreshold</code> (default: <code>10000</code>). On an incremental upload, the existing index is folded into a new combined index only when it is at most <code>mergeRatioThreshold</code> times larger than the upload; indices smaller than <code>mergeAbsoluteThreshold</code> statements are always folded in regardless of the ratio. Raise <code>mergeRatioThreshold</code> to favour query speed, lower it to favour index-time on graphs that receive many small uploads. The defaults preserve the previous behaviour for most deployments.</li>
@@ -4020,7 +4020,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.5.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.5.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.5.200"/>
-        <updated>2026-10-29T15:53:51.132Z</updated>
+        <updated>2026-11-30T17:36:03.054Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-05-28</p>
 <ul>
 <li><span class="changelog-breaking">Breaking</span>The cert-manager HTTP-01 solver network policy is no longer hardcoded to the <code>ingress-nginx</code> namespace. The <code>allow-cert-manager-resolver</code> NetworkPolicy now derives its allowed ingress sources from the new <code>networkPolicies.ingressSelector</code> value and from any <code>additionalIngress[].networkPolicySelector</code> entries. If you deploy with network policies enabled and use cert-manager HTTP-01 ACME challenges behind an nginx ingress controller, you must now set <code>networkPolicies.ingressSelector</code> to a peer matching your ingress controller's namespace, e.g. <code>{ namespaceSelector: { matchLabels: { kubernetes.io/metadata.name: ingress-nginx } } }</code>. Without it, the ACME HTTP-01 challenge can no longer reach the solver pod and certificate issuance/renewal will fail. The now-redundant <code>acme.cert-manager.io/http01-ingress-class</code> ingress annotation was removed as part of this rework.</li>
@@ -4031,7 +4031,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.5.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.5.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.5.100"/>
-        <updated>2026-10-29T15:53:51.141Z</updated>
+        <updated>2026-11-30T17:36:03.065Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-05-14</p>
 <ul>
 <li>New values block <code>oauthServer</code> with property <code>maxRefreshTokenInactivityDays</code> (default: <code>90</code>). Configures the inactivity window for OAuth refresh tokens — each successful rotation resets the expiry to now + this many days. After this many days of inactivity the token expires and the user must re-consent.</li>
@@ -4044,7 +4044,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.4.300¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.4.300</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.4.300"/>
-        <updated>2026-10-29T15:53:51.151Z</updated>
+        <updated>2026-11-30T17:36:03.073Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-04-30</p>
 <ul>
 <li><span class="changelog-breaking">Breaking</span>The <code>addUser</code> bin script flag <code>-r, --role &lt;role&gt;</code> has been replaced with <code>-a, --admin &lt;admin&gt;</code>, where the value is either <code>site</code> or <code>super</code>. Provisioning scripts that invoke <code>addUser</code> with <code>--role</code> must be updated to the new flag.</li>
@@ -4056,7 +4056,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.4.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.4.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.4.200"/>
-        <updated>2026-10-29T15:53:51.160Z</updated>
+        <updated>2026-11-30T17:36:03.085Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-04-16</p>
 <ul>
 <li><span class="changelog-breaking">Breaking</span>The <code>console.theme.material</code> property has been removed from the values file. MUI theme colors are now derived from the existing <code>console.theme</code> properties directly (e.g., <code>console.theme.primary</code>, <code>console.theme.secondary</code>). If you have <code>console.theme.material</code> set in your values file, remove it — the deployment will fail validation otherwise.</li>
@@ -4070,7 +4070,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.4.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.4.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.4.100"/>
-        <updated>2026-10-29T15:53:51.169Z</updated>
+        <updated>2026-11-30T17:36:03.093Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-04-01</p>
 <ul>
 <li>Network policies for the API pod have been updated. A new rule allows API-to-API pod communication on the worker port, and <code>additionalIngress</code> entries with a <code>networkPolicySelector</code> are now included in ingress rules for both API and console pods. If you maintain custom network policies that override the chart defaults, review the updated templates.</li>
@@ -4083,7 +4083,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.3.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.3.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.3.200"/>
-        <updated>2026-10-29T15:53:51.178Z</updated>
+        <updated>2026-11-30T17:36:03.103Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-03-19</p>
 <ul>
 <li>Simplified the ingress path rewrite annotations for the <code>/_api/</code> prefix. The generic <code>ingress-annotation-rewrite</code> helper has been replaced with a dedicated <code>ingress-annotation-strip-api-prefix</code> helper. This change is functionally equivalent for both nginx and HAProxy controllers, but if you have custom ingress overrides referencing the old helper name, they will need to be updated.</li>
@@ -4095,7 +4095,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.3.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.3.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.3.100"/>
-        <updated>2026-10-29T15:53:51.199Z</updated>
+        <updated>2026-11-30T17:36:03.112Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-03-04</p>
 <ul>
 <li>New value <code>api.bodyLimitKb</code> has been added (default: <code>5120</code>). This controls the maximum request body size in kilobytes for JSON, form, text, and SPARQL POST requests on external API routes. </li>
@@ -4107,7 +4107,7 @@ glance</a>.</p>
         <title type="html"><![CDATA[26.2.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.2.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.2.200"/>
-        <updated>2026-10-29T15:53:51.211Z</updated>
+        <updated>2026-11-30T17:36:03.119Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-02-18</p>
 <ul>
 <li><span class="changelog-breaking">Breaking</span>The <code>ingress.proxyCacheName</code> values is unused and has been removed. No
@@ -4121,7 +4121,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[26.2.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.2.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.2.100"/>
-        <updated>2026-10-29T15:53:51.221Z</updated>
+        <updated>2026-11-30T17:36:03.127Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-02-04</p>
 <p>None</p>]]></content>
     </entry>
@@ -4129,7 +4129,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[26.1.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.1.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.1.200"/>
-        <updated>2026-10-29T15:53:51.230Z</updated>
+        <updated>2026-11-30T17:36:03.133Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-01-21</p>
 <p>None</p>]]></content>
     </entry>
@@ -4137,7 +4137,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[26.1.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.1.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.1.100"/>
-        <updated>2026-10-29T15:53:51.240Z</updated>
+        <updated>2026-11-30T17:36:03.142Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-01-07</p>
 <ul>
 <li>API network policy updated to allow inter-API pod communication on the private port. API pods can now send requests to other API pods within the same namespace. This change supports distributed coordination features.</li>
@@ -4148,7 +4148,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.12.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.12.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.12.100"/>
-        <updated>2026-10-29T15:53:51.249Z</updated>
+        <updated>2026-11-30T17:36:03.149Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-12-10</p>
 <p>None</p>]]></content>
     </entry>
@@ -4156,7 +4156,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.11.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.11.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.11.200"/>
-        <updated>2026-10-29T15:53:51.262Z</updated>
+        <updated>2026-11-30T17:36:03.157Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-11-27</p>
 <ul>
 <li>Added ServiceMonitor support for environments with a Prometheus Operator deployement. Configure via <code>api.metrics.serviceMonitor.enabled</code> (default: <code>false</code>). When enabled, a ServiceMonitor resource is created with configurable scrape interval, timeout, and labels, allowing automatic scraping of TriplyDB metrics.</li>
@@ -4167,7 +4167,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.11.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.11.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.11.100"/>
-        <updated>2026-10-29T15:53:51.272Z</updated>
+        <updated>2026-11-30T17:36:03.164Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-11-12</p>
 <ul>
 <li>API service account RBAC permissions expanded: added <code>deployments</code> resource permissions
@@ -4179,7 +4179,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.10.300¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.10.300</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.10.300"/>
-        <updated>2026-10-29T15:53:51.281Z</updated>
+        <updated>2026-11-30T17:36:03.172Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-10-29</p>
 <ul>
 <li>SAML authentication attribute mapping configuration changed. The <code>auth.saml[*].attributeMappings</code> structure now supports additional properties for attribute updates. Added <code>allowOverwrite</code> boolean property to control whether attributes can be updated on subsequent logins (default: <code>false</code>). Added <code>expiresAt</code> and <code>displayedName</code> attribute mappings for temporary user accounts. Existing SAML configurations will continue to work as is</li>
@@ -4191,7 +4191,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.10.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.10.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.10.200"/>
-        <updated>2026-10-29T15:53:51.291Z</updated>
+        <updated>2026-11-30T17:36:03.180Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-10-16</p>
 <ul>
 <li>Node.js upgraded from version 22 to version 24. All TriplyDB container images now use Node.js 24 as the base runtime. This affects all pods including API, console, orchestrator, and job runners. </li>
@@ -4203,7 +4203,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.10.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.10.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.10.100"/>
-        <updated>2026-10-29T15:53:51.300Z</updated>
+        <updated>2026-11-30T17:36:03.187Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-10-02</p>
 <ul>
 <li>API service account RBAC permissions changed: added <code>leases</code> resource permissions (<code>get</code>, <code>list</code>, <code>watch</code>, <code>create</code>, <code>update</code>, <code>patch</code>) for coordination.k8s.io API group. This enables proper Kubernetes leader election coordination for watching job events.</li>
@@ -4214,7 +4214,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.9.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.9.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.9.100"/>
-        <updated>2026-10-29T15:53:51.309Z</updated>
+        <updated>2026-11-30T17:36:03.195Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-09-18</p>
 <p>None</p>]]></content>
     </entry>
@@ -4222,7 +4222,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.8.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.8.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.8.200"/>
-        <updated>2026-10-29T15:53:51.321Z</updated>
+        <updated>2026-11-30T17:36:03.202Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-08-28</p>
 <p>None</p>]]></content>
     </entry>
@@ -4230,7 +4230,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.08.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.08.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.08.100"/>
-        <updated>2026-10-29T15:53:51.330Z</updated>
+        <updated>2026-11-30T17:36:03.209Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-08-06</p>
 <p>None</p>]]></content>
     </entry>
@@ -4238,7 +4238,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.7.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.7.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.7.100"/>
-        <updated>2026-10-29T15:53:51.340Z</updated>
+        <updated>2026-11-30T17:36:03.217Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-07-16</p>
 <p>None</p>]]></content>
     </entry>
@@ -4246,7 +4246,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.6.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.6.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.6.200"/>
-        <updated>2026-10-29T15:53:51.349Z</updated>
+        <updated>2026-11-30T17:36:03.226Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-06-26</p>
 <p>None</p>]]></content>
     </entry>
@@ -4254,7 +4254,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.6.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.6.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.6.100"/>
-        <updated>2026-10-29T15:53:51.359Z</updated>
+        <updated>2026-11-30T17:36:03.238Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-06-05</p>
 <p>None</p>]]></content>
     </entry>
@@ -4262,7 +4262,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.5.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.5.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.5.100"/>
-        <updated>2026-10-29T15:53:51.368Z</updated>
+        <updated>2026-11-30T17:36:03.248Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-05-14</p>
 <p>None</p>]]></content>
     </entry>
@@ -4270,7 +4270,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.4.300¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.4.300</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.4.300"/>
-        <updated>2026-10-29T15:53:51.379Z</updated>
+        <updated>2026-11-30T17:36:03.258Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-04-28</p>
 <p>None</p>]]></content>
     </entry>
@@ -4278,7 +4278,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.4.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.4.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.4.200"/>
-        <updated>2026-10-29T15:53:51.393Z</updated>
+        <updated>2026-11-30T17:36:03.266Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-04-16</p>
 <p>None</p>]]></content>
     </entry>
@@ -4286,7 +4286,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.4.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.4.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.4.100"/>
-        <updated>2026-10-29T15:53:51.406Z</updated>
+        <updated>2026-11-30T17:36:03.275Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-04-03</p>
 <p>None</p>]]></content>
     </entry>
@@ -4294,7 +4294,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.3.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.3.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.3.200"/>
-        <updated>2026-10-29T15:53:51.419Z</updated>
+        <updated>2026-11-30T17:36:03.285Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-04-20</p>
 <p>None</p>]]></content>
     </entry>
@@ -4302,7 +4302,7 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
         <title type="html"><![CDATA[25.3.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.3.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.3.100"/>
-        <updated>2026-10-29T15:53:51.435Z</updated>
+        <updated>2026-11-30T17:36:03.293Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-03-06</p>
 <p><strong>Features</strong></p>
 <ul>
@@ -4375,7 +4375,7 @@ will now be set like this:
         <title type="html"><![CDATA[25.2.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.2.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.2.200"/>
-        <updated>2026-10-29T15:53:51.446Z</updated>
+        <updated>2026-11-30T17:36:03.303Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-02-20</p>
 <p>None</p>]]></content>
     </entry>
@@ -4383,7 +4383,7 @@ will now be set like this:
         <title type="html"><![CDATA[25.2.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.2.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.2.100"/>
-        <updated>2026-10-29T15:53:51.456Z</updated>
+        <updated>2026-11-30T17:36:03.311Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-02-06</p>
 <ul>
 <li>The type <code>tdbServices.customLabels</code> changed from an array to an object. I.e., change
@@ -4401,7 +4401,7 @@ to:
         <title type="html"><![CDATA[25.1.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.1.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.1.200"/>
-        <updated>2026-10-29T15:53:51.468Z</updated>
+        <updated>2026-11-30T17:36:03.320Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-01-23</p>
 <ul>
 <li><code>disablePreUpgradeHook</code> setting is no longer needed. If you have set this, you can
@@ -4412,7 +4412,7 @@ to:
         <title type="html"><![CDATA[25.1.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#25.1.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#25.1.100"/>
-        <updated>2026-10-29T15:53:51.479Z</updated>
+        <updated>2026-11-30T17:36:03.329Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2025-01-09</p>
 <ul>
 <li><code>indexJobs.storageClassName</code> and <code>queryJobs.storageClassName</code> are both required properties now.</li>
@@ -4428,7 +4428,7 @@ to:
         <title type="html"><![CDATA[24.12.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.12.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.12.200"/>
-        <updated>2026-10-29T15:53:51.491Z</updated>
+        <updated>2026-11-30T17:36:03.337Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-12-18</p>
 <p>None</p>]]></content>
     </entry>
@@ -4436,7 +4436,7 @@ to:
         <title type="html"><![CDATA[24.12.104¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.12.104</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.12.104"/>
-        <updated>2026-10-29T15:53:51.501Z</updated>
+        <updated>2026-11-30T17:36:03.346Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-12-06</p>
 <ul>
 <li>The <code>.disableNetworkPolicies</code> property is removed. Instead, use the
@@ -4457,7 +4457,7 @@ to:
         <title type="html"><![CDATA[24.11.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.11.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.11.200"/>
-        <updated>2026-10-29T15:53:51.511Z</updated>
+        <updated>2026-11-30T17:36:03.355Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-11-22</p>
 <p>None</p>]]></content>
     </entry>
@@ -4465,7 +4465,7 @@ to:
         <title type="html"><![CDATA[24.11.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.11.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.11.100"/>
-        <updated>2026-10-29T15:53:51.523Z</updated>
+        <updated>2026-11-30T17:36:03.369Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-11-08</p>
 <p>None</p>]]></content>
     </entry>
@@ -4473,7 +4473,7 @@ to:
         <title type="html"><![CDATA[24.10.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.10.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.10.200"/>
-        <updated>2026-10-29T15:53:51.534Z</updated>
+        <updated>2026-11-30T17:36:03.377Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-10-25</p>
 <p>The <code>.defaultImageRegistry</code> and <code>triplydbImageRegistry</code> fields are now removed.
 If you used these fields, then you should instead reference the full image path (without the tag) for the images.</p>
@@ -4502,7 +4502,7 @@ for these keys:</p>
         <title type="html"><![CDATA[24.10.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.10.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.10.100"/>
-        <updated>2026-10-29T15:53:51.545Z</updated>
+        <updated>2026-11-30T17:36:03.384Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-10-11</p>
 <p>None</p>]]></content>
     </entry>
@@ -4510,7 +4510,7 @@ for these keys:</p>
         <title type="html"><![CDATA[24.9.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.9.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.9.200"/>
-        <updated>2026-10-29T15:53:51.556Z</updated>
+        <updated>2026-11-30T17:36:03.395Z</updated>
         <content type="html"><![CDATA[<p><strong>Release date:</strong> 2024-09-27</p>
 <p>None</p>]]></content>
     </entry>
@@ -4518,7 +4518,7 @@ for these keys:</p>
         <title type="html"><![CDATA[24.9.100¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.9.100</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.9.100"/>
-        <updated>2026-10-29T15:53:51.570Z</updated>
+        <updated>2026-11-30T17:36:03.402Z</updated>
         <content type="html"><![CDATA[<p>The version scheme for the TriplyDB helm charts changed. This is now reflected in this technical changelog.</p>
 <ul>
 <li><code>indexingChunkSize</code> (if present) should move to <code>indexJobs.chunkSize</code></li>
@@ -4529,28 +4529,28 @@ for these keys:</p>
         <title type="html"><![CDATA[24.08.1¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.08.1</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.08.1"/>
-        <updated>2026-10-29T15:53:51.582Z</updated>
+        <updated>2026-11-30T17:36:03.410Z</updated>
         <content type="html"><![CDATA[<p>None</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[24.08.0¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.08.0</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.08.0"/>
-        <updated>2026-10-29T15:53:51.592Z</updated>
+        <updated>2026-11-30T17:36:03.418Z</updated>
         <content type="html"><![CDATA[<p>The <code>service-orchestrator</code> key is renamed to <code>orchestrator</code></p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[24.07.1¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.07.1</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.07.1"/>
-        <updated>2026-10-29T15:53:51.602Z</updated>
+        <updated>2026-11-30T17:36:03.425Z</updated>
         <content type="html"><![CDATA[<p>None</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[24.07.0¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.07.0</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.07.0"/>
-        <updated>2026-10-29T15:53:51.612Z</updated>
+        <updated>2026-11-30T17:36:03.433Z</updated>
         <content type="html"><![CDATA[<h3 id="saml">SAML<a class="headerlink" href="#saml" title="Permanent link">¶</a></h3>
 <p>SAML configurations changed as follows:</p>
 <ul>
@@ -4562,14 +4562,14 @@ for these keys:</p>
         <title type="html"><![CDATA[24.06.1¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.06.1</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.06.1"/>
-        <updated>2026-10-29T15:53:51.624Z</updated>
+        <updated>2026-11-30T17:36:03.441Z</updated>
         <content type="html"><![CDATA[<p>None</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[24.06.0¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#24.06.0</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#24.06.0"/>
-        <updated>2026-10-29T15:53:51.640Z</updated>
+        <updated>2026-11-30T17:36:03.450Z</updated>
         <content type="html"><![CDATA[<h3 id="version-tags">Version tags<a class="headerlink" href="#version-tags" title="Permanent link">¶</a></h3>
 <ul>
 <li>Version tags changed. If you have hardcoded versions in your values file (e.g. <code>api.version</code> or <code>console.version</code>), then remove the <code>-k8</code> postfix. E.g., change <code>24.05.1-k8</code> to <code>24.05.1</code></li>
