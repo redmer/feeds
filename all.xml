@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://redmer.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-09T17:36:42.657Z</updated>
+    <updated>2026-12-10T05:40:26.927Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <entry>
         <title type="html"><![CDATA[The Quiet Revolution in AI Memory (The Knowledge Graph Guys?)]]></title>
@@ -1625,6 +1625,31 @@
   </div>]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[26.12.100¶ (TriplyDB–Changelog)]]></title>
+        <id>https://docs.triply.cc/reference/changelog/#26.12.100</id>
+        <link href="https://docs.triply.cc/reference/changelog/#26.12.100"/>
+        <updated>2026-12-10T05:40:23.025Z</updated>
+        <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-12-09</p>
+<p><strong>Features</strong></p>
+<ul>
+<li><span class="changelog-area">Data Upload</span>HTML files can be uploaded. They are converted to RDF with the Facade-X mapping that SPARQL Anything uses for HTML, which keeps the structure of the document: each element, its attributes, and its children in order. A file that cannot be read as HTML, such as one without a <code>&lt;!DOCTYPE&gt;</code>, is refused. <span class="changelog-issues" title="Issue number, to quote when you contact support">#13632</span></li>
+<li><span class="changelog-area">SPARQL IDE</span>Autocompletion of terms ignores case and accents, in the SPARQL editor and in the filters of the table view: typing <code>amsterdam</code> also suggests <code>Amsterdam</code>. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11246</span></li>
+<li><span class="changelog-area">SPARQL</span>Queries over datasets with pending edits, such as datasets changed in the data editor, run faster. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11345</span></li>
+<li><span class="changelog-area">SPARQL IDE</span>The SPARQL editor has a reference panel that lists the SPARQL functions and syntax, and the SHACL functions the dataset and the instance define, with search and a button to insert one. Hovering a function or keyword shows its signature and description, also in saved queries and in query views of stories. AI assistants can look up the SHACL functions of a dataset and the instance through MCP. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10608</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>The import-from-web task follows the pages of a paginated API, by its <code>Link: rel="next"</code> header or by a cursor, next URL, offset or page number in the response, and imports the records of every page. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15130</span> </li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>A button that runs a flow from a story or description can fix the values of the flow's variables, and can run the flow without asking the reader to confirm. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15140</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">MCP</span>AI assistants can abort a flow run.</li>
+</ul>
+<p><strong>Issues fixed</strong></p>
+<ul>
+<li><span class="changelog-area">SPARQL</span>A triple pattern that repeats a variable, such as <code>?x ex:q ?x</code>, could match triples whose terms differ when the query had other triple patterns, giving wrong results. <span class="changelog-issues" title="Issue number, to quote when you contact support">#14997</span></li>
+<li><span class="changelog-area">SPARQL IDE</span>Subject suggestions for a predicate, such as in the subject filter of the table view, were out of alphabetical order, and could leave out subjects that sort first. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15199</span></li>
+<li><span class="changelog-area">Console</span>Cancelling the Create group dialog on an account page left the page.</li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>When tasks of one flow loaded data into different graphs of the same dataset at the same time, one task could undo what another wrote. The flow builder also warned that such tasks were not ordered by an edge. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15198</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>The page of a flow run could show an outdated state after its connection to the server was restored.</li>
+</ul>]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[26.11.200¶ (TriplyDB–Changelog)]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.11.200</id>
         <link href="https://docs.triply.cc/reference/changelog/#26.11.200"/>
@@ -2080,14 +2105,10 @@ glance</a>.</p>
 <ul>
 <li><span class="changelog-area">Data Upload</span>Fixed an issue where importing certain XML files failed with an uninformative error message when the file's actual encoding did not match its declared encoding. The error message now clearly indicates the encoding problem. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11205</span></li>
 <li><span class="changelog-area">Data Editor</span>Fixed an issue where the class navigator timed out on datasets with many statements, making it impossible to use the editor on large datasets. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11182</span></li>
-</ul>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[26.2.200¶ (TriplyDB–Changelog)]]></title>
-        <id>https://docs.triply.cc/reference/changelog/#26.2.200</id>
-        <link href="https://docs.triply.cc/reference/changelog/#26.2.200"/>
-        <updated>2026-11-30T17:36:00.119Z</updated>
-        <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-02-18</p>
+</ul>
+<details class="older-releases" id="older-releases"><summary>Show 55 older releases</summary>
+<h2 id="26.2.200">26.2.200<a class="headerlink" href="#26.2.200" title="Permanent link">¶</a></h2>
+<p><strong>Release date:</strong> 2026-02-18</p>
 <p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">Data Editor</span>Improved the SKOS setup experience. When no SKOS concepts are present in a dataset, users now see guidance on how to get started with SKOS navigation. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11150</span></li>
@@ -2099,7 +2120,6 @@ glance</a>.</p>
 <li><span class="changelog-area">SPARQL</span>Fixed an issue where introspection functions (such as <code>tf:authenticated_user_url()</code>) did not work in SPARQL UPDATE queries. These functions now work in any WHERE clause. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10653</span></li>
 <li><span class="changelog-area">SPARQL</span>Fixed an issue where the SERVICE clause did not work in SPARQL UPDATE queries, even though the same clause worked correctly in SELECT queries. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10440</span></li>
 </ul>
-<details class="older-releases" id="older-releases"><summary>Show 54 older releases</summary>
 <h2 id="26.2.100">26.2.100<a class="headerlink" href="#26.2.100" title="Permanent link">¶</a></h2>
 <p><strong>Release date:</strong> 2026-02-04</p>
 <p><strong>Features</strong></p>
@@ -2821,6 +2841,24 @@ glance</a>.</p>
 <li>The LD-Browser does not render an image, even though an image is present in the describe result. <span class="changelog-issues" title="Issue number, to quote when you contact support">#8371</span></li>
 </ul>
 </details>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[26.2.200¶ (TriplyDB–Changelog)]]></title>
+        <id>https://docs.triply.cc/reference/changelog/#26.2.200</id>
+        <link href="https://docs.triply.cc/reference/changelog/#26.2.200"/>
+        <updated>2026-11-30T17:36:00.119Z</updated>
+        <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-02-18</p>
+<p><strong>Features</strong></p>
+<ul>
+<li><span class="changelog-area">Data Editor</span>Improved the SKOS setup experience. When no SKOS concepts are present in a dataset, users now see guidance on how to get started with SKOS navigation. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11150</span></li>
+<li><span class="changelog-area">Console</span>Improved loading performance of the admin queries table. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11069</span></li>
+</ul>
+<p><strong>Issues fixed</strong></p>
+<ul>
+<li><span class="changelog-area">Data Upload</span>Fixed an issue where importing data from a URL could fail because an already decompressed file was incorrectly treated as compressed. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11175</span></li>
+<li><span class="changelog-area">SPARQL</span>Fixed an issue where introspection functions (such as <code>tf:authenticated_user_url()</code>) did not work in SPARQL UPDATE queries. These functions now work in any WHERE clause. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10653</span></li>
+<li><span class="changelog-area">SPARQL</span>Fixed an issue where the SERVICE clause did not work in SPARQL UPDATE queries, even though the same clause worked correctly in SELECT queries. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10440</span></li>
+</ul>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[26.2.100¶ (TriplyDB–Changelog)]]></title>
@@ -3813,6 +3851,19 @@ glance</a>.</p>
 </ul>]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[26.12.100¶ (TriplyDB–Technical changelog)]]></title>
+        <id>https://docs.triply.cc/reference/technical-changelog/#26.12.100</id>
+        <link href="https://docs.triply.cc/reference/technical-changelog/#26.12.100"/>
+        <updated>2026-12-10T05:40:25.578Z</updated>
+        <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-12-09</p>
+<ul>
+<li>A license change is applied within a minute of Triply changing it, rather than at the next run of the refresh-license cronjob (every 4 hours)</li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span>A new feature toggle <code>adminSettings.featureToggles.dataQuality</code> switches on data quality in the redesigned console: the Data quality page of datasets and SHACL violations in the data editor. A SHACL validation runs as a flow run, and keeps every report it makes as a graph in the dataset.</li>
+<li>The <code>deleteUser</code> script deletes several users in one run: repeat <code>-u &lt;username&gt;</code>, or read the names from stdin with <code>--stdin</code>. <code>--dry-run</code> reports what would be deleted without deleting anything, and <code>--cascade</code> also deletes the groups a user is the only owner of.</li>
+<li>The janitor uses a constant amount of memory when the trash holds millions of files.</li>
+</ul>]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[26.11.200¶ (TriplyDB–Technical changelog)]]></title>
         <id>https://docs.triply.cc/reference/technical-changelog/#26.11.200</id>
         <link href="https://docs.triply.cc/reference/technical-changelog/#26.11.200"/>
@@ -4307,63 +4358,63 @@ Ingress templates have been refactored to support both nginx and HAProxy ingress
 <p><strong>Features</strong></p>
 <ul>
 <li>SAML can now be configured through native helm values, instead of using environment variables for the API pod. I.e., A configuration like this:
-<pre class="highlight"><code class="language-yaml">api:
-  env:
-    TRIPLY__SAML__0__ENTRY_POINT: some_entrypoint_url
-    TRIPLY__SAML__0__IDP: some_idp_id
-    TRIPLY__SAML__0__IDP_ATTRIBUTE_MAPPINGS__EMAIL__KEY: http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress
-    TRIPLY__SAML__0__IDP_ATTRIBUTE_MAPPINGS__NAME__KEY: http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier
-    TRIPLY__SAML__0__ISSUER: some_issuer_id
-    TRIPLY__SAML__0__LABEL: Login with SAML
-    TRIPLY__SAML__0__SIGNATURE_ALGORITHM: RSA_SHA256
-    TRIPLY__SAML__0__SUPPORT_IDP_LOGOUT: "false"
-    TRIPLY__SAML__0__WANT_AUTHN_RESPONSE_SIGNED: "false"
-    TRIPLY__SAML__0__IDP_CERT:
-      valueFrom:
-        secretKeyRef:
-          name: saml-credentials-0
-          key: CERT
-    TRIPLY__SAML__0__PRIVATE_KEY:
-      valueFrom:
-        secretKeyRef:
-          name: saml-credentials-0
-          key: PRIVATE_KEY
-    TRIPLY__SAML__0__PUBLIC_CERT:
-      valueFrom:
-        secretKeyRef:
-          name: saml-credentials-0
-          key: SIGNING_CERT
-    TRIPLY__SAML__0__DECRYPTION_CERT:
-      valueFrom:
-        secretKeyRef:
-          name: saml-credentials-0
-          key: DECRYPTION_CERT
-    TRIPLY__SAML__0__DECRYPTION_PVK:
-      valueFrom:
-        secretKeyRef:
-          name: saml-credentials-0
-          key: DECRYPTION_PVK</code></pre>
+<pre class="highlight"><code class="language-yaml hljs" data-highlighted="yes"><span class="hljs-attr">api:</span>
+  <span class="hljs-attr">env:</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__ENTRY_POINT:</span> <span class="hljs-string">some_entrypoint_url</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__IDP:</span> <span class="hljs-string">some_idp_id</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__IDP_ATTRIBUTE_MAPPINGS__EMAIL__KEY:</span> <span class="hljs-string">http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__IDP_ATTRIBUTE_MAPPINGS__NAME__KEY:</span> <span class="hljs-string">http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__ISSUER:</span> <span class="hljs-string">some_issuer_id</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__LABEL:</span> <span class="hljs-string">Login</span> <span class="hljs-string">with</span> <span class="hljs-string">SAML</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__SIGNATURE_ALGORITHM:</span> <span class="hljs-string">RSA_SHA256</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__SUPPORT_IDP_LOGOUT:</span> <span class="hljs-string">"false"</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__WANT_AUTHN_RESPONSE_SIGNED:</span> <span class="hljs-string">"false"</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__IDP_CERT:</span>
+      <span class="hljs-attr">valueFrom:</span>
+        <span class="hljs-attr">secretKeyRef:</span>
+          <span class="hljs-attr">name:</span> <span class="hljs-string">saml-credentials-0</span>
+          <span class="hljs-attr">key:</span> <span class="hljs-string">CERT</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__PRIVATE_KEY:</span>
+      <span class="hljs-attr">valueFrom:</span>
+        <span class="hljs-attr">secretKeyRef:</span>
+          <span class="hljs-attr">name:</span> <span class="hljs-string">saml-credentials-0</span>
+          <span class="hljs-attr">key:</span> <span class="hljs-string">PRIVATE_KEY</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__PUBLIC_CERT:</span>
+      <span class="hljs-attr">valueFrom:</span>
+        <span class="hljs-attr">secretKeyRef:</span>
+          <span class="hljs-attr">name:</span> <span class="hljs-string">saml-credentials-0</span>
+          <span class="hljs-attr">key:</span> <span class="hljs-string">SIGNING_CERT</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__DECRYPTION_CERT:</span>
+      <span class="hljs-attr">valueFrom:</span>
+        <span class="hljs-attr">secretKeyRef:</span>
+          <span class="hljs-attr">name:</span> <span class="hljs-string">saml-credentials-0</span>
+          <span class="hljs-attr">key:</span> <span class="hljs-string">DECRYPTION_CERT</span>
+    <span class="hljs-attr">TRIPLY__SAML__0__DECRYPTION_PVK:</span>
+      <span class="hljs-attr">valueFrom:</span>
+        <span class="hljs-attr">secretKeyRef:</span>
+          <span class="hljs-attr">name:</span> <span class="hljs-string">saml-credentials-0</span>
+          <span class="hljs-attr">key:</span> <span class="hljs-string">DECRYPTION_PVK</span></code></pre>
 will now be set like this:
-<pre class="highlight"><code class="language-yaml">auth:
-  saml:
-    some_idp_id:
-      entryPoint: some_entrypoint_url
-      issuer: some_issuer_id
-      label: Login with SAML
-      signatureAlgorithm: RSA_SHA256
-      idpAttributeMappings:
-        email:
-          key: http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress
-        name:
-          key: http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier
-      additionalConfig:
-        wantAuthnResponseSigned: false
-        supportIdpLogout: false
-      idpCertSecret:
-        name: saml-credentials-0
-        key: CERT
-      spCertSecret:
-        name: saml-sp-certs</code></pre></li>
+<pre class="highlight"><code class="language-yaml hljs" data-highlighted="yes"><span class="hljs-attr">auth:</span>
+  <span class="hljs-attr">saml:</span>
+    <span class="hljs-attr">some_idp_id:</span>
+      <span class="hljs-attr">entryPoint:</span> <span class="hljs-string">some_entrypoint_url</span>
+      <span class="hljs-attr">issuer:</span> <span class="hljs-string">some_issuer_id</span>
+      <span class="hljs-attr">label:</span> <span class="hljs-string">Login</span> <span class="hljs-string">with</span> <span class="hljs-string">SAML</span>
+      <span class="hljs-attr">signatureAlgorithm:</span> <span class="hljs-string">RSA_SHA256</span>
+      <span class="hljs-attr">idpAttributeMappings:</span>
+        <span class="hljs-attr">email:</span>
+          <span class="hljs-attr">key:</span> <span class="hljs-string">http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress</span>
+        <span class="hljs-attr">name:</span>
+          <span class="hljs-attr">key:</span> <span class="hljs-string">http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier</span>
+      <span class="hljs-attr">additionalConfig:</span>
+        <span class="hljs-attr">wantAuthnResponseSigned:</span> <span class="hljs-literal">false</span>
+        <span class="hljs-attr">supportIdpLogout:</span> <span class="hljs-literal">false</span>
+      <span class="hljs-attr">idpCertSecret:</span>
+        <span class="hljs-attr">name:</span> <span class="hljs-string">saml-credentials-0</span>
+        <span class="hljs-attr">key:</span> <span class="hljs-string">CERT</span>
+      <span class="hljs-attr">spCertSecret:</span>
+        <span class="hljs-attr">name:</span> <span class="hljs-string">saml-sp-certs</span></code></pre></li>
 </ul>
 <p>Note that:</p>
 <ul>
@@ -4388,13 +4439,13 @@ will now be set like this:
 <ul>
 <li>The type <code>tdbServices.customLabels</code> changed from an array to an object. I.e., change
   this:
-<pre class="highlight"><code>tdbServices:
+<pre class="highlight"><code data-highlighted="yes" class="hljs language-vbnet"><span class="hljs-symbol">tdbServices:</span>
   customLabels:
-  - VAL=KEY</code></pre>
+  - VAL=<span class="hljs-keyword">KEY</span></code></pre>
 to:
-<pre class="highlight"><code>tdbServices:
-  customLabels:
-    VAL: KEY</code></pre></li>
+<pre class="highlight"><code data-highlighted="yes" class="hljs language-yaml"><span class="hljs-attr">tdbServices:</span>
+  <span class="hljs-attr">customLabels:</span>
+    <span class="hljs-attr">VAL:</span> <span class="hljs-string">KEY</span></code></pre></li>
 </ul>]]></content>
     </entry>
     <entry>
@@ -4447,11 +4498,11 @@ to:
  for more info on such selectors. Specify this selector in
   <code>networkPolicies.ingressSelector</code>. An example definition is the following:</li>
 </ul>
-<pre class="highlight"><code>networkPolicies:
-  ingressSelector:
-    namespaceSelector:
-      matchLabels:
-        kubernetes.io/metadata.name: ingress-nginx</code></pre>]]></content>
+<pre class="highlight"><code data-highlighted="yes" class="hljs language-yaml"><span class="hljs-attr">networkPolicies:</span>
+  <span class="hljs-attr">ingressSelector:</span>
+    <span class="hljs-attr">namespaceSelector:</span>
+      <span class="hljs-attr">matchLabels:</span>
+        <span class="hljs-attr">kubernetes.io/metadata.name:</span> <span class="hljs-string">ingress-nginx</span></code></pre>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[24.11.200¶ (TriplyDB–Technical changelog)]]></title>

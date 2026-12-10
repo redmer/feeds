@@ -2,9 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://docs.triply.cc/reference/changelog/</id>
     <title>TriplyDB–Changelog</title>
-    <updated>2026-12-09T17:36:42.649Z</updated>
+    <updated>2026-12-10T05:40:26.941Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://docs.triply.cc/reference/changelog/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[26.12.100¶]]></title>
+        <id>https://docs.triply.cc/reference/changelog/#26.12.100</id>
+        <link href="https://docs.triply.cc/reference/changelog/#26.12.100"/>
+        <updated>2026-12-10T05:40:23.025Z</updated>
+        <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-12-09</p>
+<p><strong>Features</strong></p>
+<ul>
+<li><span class="changelog-area">Data Upload</span>HTML files can be uploaded. They are converted to RDF with the Facade-X mapping that SPARQL Anything uses for HTML, which keeps the structure of the document: each element, its attributes, and its children in order. A file that cannot be read as HTML, such as one without a <code>&lt;!DOCTYPE&gt;</code>, is refused. <span class="changelog-issues" title="Issue number, to quote when you contact support">#13632</span></li>
+<li><span class="changelog-area">SPARQL IDE</span>Autocompletion of terms ignores case and accents, in the SPARQL editor and in the filters of the table view: typing <code>amsterdam</code> also suggests <code>Amsterdam</code>. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11246</span></li>
+<li><span class="changelog-area">SPARQL</span>Queries over datasets with pending edits, such as datasets changed in the data editor, run faster. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11345</span></li>
+<li><span class="changelog-area">SPARQL IDE</span>The SPARQL editor has a reference panel that lists the SPARQL functions and syntax, and the SHACL functions the dataset and the instance define, with search and a button to insert one. Hovering a function or keyword shows its signature and description, also in saved queries and in query views of stories. AI assistants can look up the SHACL functions of a dataset and the instance through MCP. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10608</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>The import-from-web task follows the pages of a paginated API, by its <code>Link: rel="next"</code> header or by a cursor, next URL, offset or page number in the response, and imports the records of every page. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15130</span> </li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>A button that runs a flow from a story or description can fix the values of the flow's variables, and can run the flow without asking the reader to confirm. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15140</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">MCP</span>AI assistants can abort a flow run.</li>
+</ul>
+<p><strong>Issues fixed</strong></p>
+<ul>
+<li><span class="changelog-area">SPARQL</span>A triple pattern that repeats a variable, such as <code>?x ex:q ?x</code>, could match triples whose terms differ when the query had other triple patterns, giving wrong results. <span class="changelog-issues" title="Issue number, to quote when you contact support">#14997</span></li>
+<li><span class="changelog-area">SPARQL IDE</span>Subject suggestions for a predicate, such as in the subject filter of the table view, were out of alphabetical order, and could leave out subjects that sort first. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15199</span></li>
+<li><span class="changelog-area">Console</span>Cancelling the Create group dialog on an account page left the page.</li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>When tasks of one flow loaded data into different graphs of the same dataset at the same time, one task could undo what another wrote. The flow builder also warned that such tasks were not ordered by an edge. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15198</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>The page of a flow run could show an outdated state after its connection to the server was restored.</li>
+</ul>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[26.11.200¶]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.11.200</id>
@@ -461,14 +486,10 @@ glance</a>.</p>
 <ul>
 <li><span class="changelog-area">Data Upload</span>Fixed an issue where importing certain XML files failed with an uninformative error message when the file's actual encoding did not match its declared encoding. The error message now clearly indicates the encoding problem. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11205</span></li>
 <li><span class="changelog-area">Data Editor</span>Fixed an issue where the class navigator timed out on datasets with many statements, making it impossible to use the editor on large datasets. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11182</span></li>
-</ul>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[26.2.200¶]]></title>
-        <id>https://docs.triply.cc/reference/changelog/#26.2.200</id>
-        <link href="https://docs.triply.cc/reference/changelog/#26.2.200"/>
-        <updated>2026-10-29T15:53:47.202Z</updated>
-        <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-02-18</p>
+</ul>
+<details class="older-releases" id="older-releases"><summary>Show 55 older releases</summary>
+<h2 id="26.2.200">26.2.200<a class="headerlink" href="#26.2.200" title="Permanent link">¶</a></h2>
+<p><strong>Release date:</strong> 2026-02-18</p>
 <p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">Data Editor</span>Improved the SKOS setup experience. When no SKOS concepts are present in a dataset, users now see guidance on how to get started with SKOS navigation. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11150</span></li>
@@ -480,7 +501,6 @@ glance</a>.</p>
 <li><span class="changelog-area">SPARQL</span>Fixed an issue where introspection functions (such as <code>tf:authenticated_user_url()</code>) did not work in SPARQL UPDATE queries. These functions now work in any WHERE clause. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10653</span></li>
 <li><span class="changelog-area">SPARQL</span>Fixed an issue where the SERVICE clause did not work in SPARQL UPDATE queries, even though the same clause worked correctly in SELECT queries. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10440</span></li>
 </ul>
-<details class="older-releases" id="older-releases"><summary>Show 54 older releases</summary>
 <h2 id="26.2.100">26.2.100<a class="headerlink" href="#26.2.100" title="Permanent link">¶</a></h2>
 <p><strong>Release date:</strong> 2026-02-04</p>
 <p><strong>Features</strong></p>
@@ -1202,6 +1222,24 @@ glance</a>.</p>
 <li>The LD-Browser does not render an image, even though an image is present in the describe result. <span class="changelog-issues" title="Issue number, to quote when you contact support">#8371</span></li>
 </ul>
 </details>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[26.2.200¶]]></title>
+        <id>https://docs.triply.cc/reference/changelog/#26.2.200</id>
+        <link href="https://docs.triply.cc/reference/changelog/#26.2.200"/>
+        <updated>2026-10-29T15:53:47.202Z</updated>
+        <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-02-18</p>
+<p><strong>Features</strong></p>
+<ul>
+<li><span class="changelog-area">Data Editor</span>Improved the SKOS setup experience. When no SKOS concepts are present in a dataset, users now see guidance on how to get started with SKOS navigation. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11150</span></li>
+<li><span class="changelog-area">Console</span>Improved loading performance of the admin queries table. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11069</span></li>
+</ul>
+<p><strong>Issues fixed</strong></p>
+<ul>
+<li><span class="changelog-area">Data Upload</span>Fixed an issue where importing data from a URL could fail because an already decompressed file was incorrectly treated as compressed. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11175</span></li>
+<li><span class="changelog-area">SPARQL</span>Fixed an issue where introspection functions (such as <code>tf:authenticated_user_url()</code>) did not work in SPARQL UPDATE queries. These functions now work in any WHERE clause. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10653</span></li>
+<li><span class="changelog-area">SPARQL</span>Fixed an issue where the SERVICE clause did not work in SPARQL UPDATE queries, even though the same clause worked correctly in SELECT queries. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10440</span></li>
+</ul>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[26.2.100¶]]></title>
