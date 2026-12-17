@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://docs.triply.cc/reference/changelog/</id>
     <title>TriplyDB–Changelog</title>
-    <updated>2026-12-17T05:35:59.407Z</updated>
+    <updated>2026-12-17T17:35:20.464Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://docs.triply.cc/reference/changelog/favicon.ico</icon>
     <entry>
@@ -28,7 +28,16 @@
 <li><span class="changelog-area">Console</span>Cancelling the Create group dialog on an account page left the page.</li>
 <li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>When tasks of one flow loaded data into different graphs of the same dataset at the same time, one task could undo what another wrote. The flow builder also warned that such tasks were not ordered by an edge. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15198</span></li>
 <li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>The page of a flow run could show an outdated state after its connection to the server was restored.</li>
-</ul>]]></content>
+</ul>
+<div class="patch-releases">
+<p><strong>Patch releases</strong></p>
+<ul>
+<li id="26.12.101"><strong>26.12.101</strong> · 2026-12-17<ul>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>A flow task could fail with "Something went wrong" when it saved its result, after it had done its work.</li>
+</ul>
+</li>
+</ul>
+</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[26.11.200¶]]></title>
