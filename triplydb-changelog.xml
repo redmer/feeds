@@ -2,9 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://docs.triply.cc/reference/changelog/</id>
     <title>TriplyDB–Changelog</title>
-    <updated>2026-12-23T05:35:34.820Z</updated>
+    <updated>2026-12-23T17:35:17.649Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://docs.triply.cc/reference/changelog/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[26.12.200¶]]></title>
+        <id>https://docs.triply.cc/reference/changelog/#26.12.200</id>
+        <link href="https://docs.triply.cc/reference/changelog/#26.12.200"/>
+        <updated>2026-12-23T17:35:13.306Z</updated>
+        <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-12-23</p>
+<p><strong>Features</strong></p>
+<ul>
+<li><span class="changelog-area">Assets</span><span class="changelog-breaking">Breaking</span>An asset name is a file name. An asset uploaded with a path as its name, such as <code>images/logo.gif</code>, is stored under the last part, <code>logo.gif</code>. Existing assets are renamed the same way. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11334</span></li>
+<li><span class="changelog-area">Assets</span><span class="changelog-breaking">Breaking</span>Two assets of a dataset can no longer have names that differ only in case, such as <code>Logo.gif</code> and <code>logo.gif</code>. Uploading the second is refused, or adds a version to the existing asset when the upload asks for that. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11334</span></li>
+<li><span class="changelog-area">Assets</span>All assets of a dataset can be downloaded at once, as one <code>.tar.gz</code> file with the latest version of each asset: with <strong>Download all assets</strong> on the assets page, or through the API. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11334</span></li>
+<li><span class="changelog-area">SPARQL IDE</span>The SPARQL editor suggests the dataset's graph names wherever a query or update names a graph, such as after <code>graph</code>, <code>from</code> and <code>with</code>. Press Ctrl+Space after the keyword and a space to see all graph names, or type the start of a prefixed name or IRI to narrow them down. <span class="changelog-issues" title="Issue number, to quote when you contact support">#2714</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Data Quality</span>The Data quality page of a dataset shows the results of the latest SHACL validation as a dashboard. Violations are counted per severity, type of constraint, class and resource, can be filtered on each of these, and link to the resource in the data editor. <span class="changelog-issues" title="Issue number, to quote when you contact support">#14983</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Data Editor</span>With data quality switched on, checking a resource and counting the violations of a dataset are much faster on large datasets. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15194</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Data Editor</span>With data quality switched on, the messages of a resource keep a fixed order: the most severe first, then the order of the shape. Saving waits until an opened resource has been checked, and stops once when the check finds a message that was not shown yet. Saving again stores the change. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15230</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>The schedules and hooks of a flow show who owns them, and warn when the owner lacks the permissions to run the flow. Someone who manages the flow can take over the schedule or hook with <strong>Take ownership</strong>. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15177</span></li>
+</ul>
+<p><strong>Issues fixed</strong></p>
+<ul>
+<li><span class="changelog-area">SPARQL IDE</span>In a query with more than about 1,400 triple patterns in one block, the editor lost its highlighting or marked the valid query as a syntax error. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10470</span></li>
+<li><span class="changelog-area">Assets</span>Deleting the only version of an asset, left an empty asset. Now, the asset is deleted with its last version. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15184</span></li>
+<li><span class="changelog-area">Console</span>Typing a literal with a datatype in the object filter of the table view, the way the table shows it, gave no suggestions. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15192</span></li>
+<li><span class="changelog-area">SPARQL</span>A query with a <code>service silent</code> call that failed could give wrong results when a later part of the query used a variable from that call.</li>
+<li><span class="changelog-area">SPARQL</span>A property path in a <code>service</code> clause that calls another dataset on the same instance could miss results.</li>
+<li><span class="changelog-area">SPARQL</span>GeoSPARQL relations such as <code>geof:sfWithin</code> took the height of a point into account, so a point with a height was not within the same point without one. They could also fail on geometries with points very close together.</li>
+<li><span class="changelog-area">Data Upload</span>An XML file with a relative namespace, or with a prefix that a dataset cannot store such as <code>_x</code>, failed to upload.</li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>The last change in the configuration of a task was lost when clicking Save while the field was still being edited. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15203</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>The page of a flow run did not show which branch a decision took. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15175</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>The variables of an upload hook were missing from the flow builder while the hook was disabled. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15207</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Flows</span>In the redesigned console, the SHACL validation task asked for a shapes graph, although it also takes a dataset. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15176</span></li>
+<li class="preview"><span class="availability-mark availability-preview">Preview</span><span class="changelog-area">Console</span>In the redesigned console, pages that could not be found or opened had an empty or inconsistent sidebar. <span class="changelog-issues" title="Issue number, to quote when you contact support">#15144</span></li>
+</ul>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[26.12.100¶]]></title>
         <id>https://docs.triply.cc/reference/changelog/#26.12.100</id>
@@ -479,14 +512,10 @@ glance</a>.</p>
 <p><strong>Issues fixed</strong></p>
 <ul>
 <li><span class="changelog-area">SPARQL</span>Fixed an issue where certain HTML/SVG visualizations in the SPARQL Gallery caused an error, preventing the gallery from rendering correctly. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11216</span> </li>
-</ul>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[26.3.100¶]]></title>
-        <id>https://docs.triply.cc/reference/changelog/#26.3.100</id>
-        <link href="https://docs.triply.cc/reference/changelog/#26.3.100"/>
-        <updated>2026-10-29T15:53:47.193Z</updated>
-        <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-03-04</p>
+</ul>
+<details class="older-releases" id="older-releases"><summary>Show 56 older releases</summary>
+<h2 id="26.3.100">26.3.100<a class="headerlink" href="#26.3.100" title="Permanent link">¶</a></h2>
+<p><strong>Release date:</strong> 2026-03-04</p>
 <p><strong>Features</strong></p>
 <ul>
 <li><span class="changelog-area">API</span>Added OpenAPI descriptions for public API routes. Developers integrating with the TriplyDB API can now discover available endpoints, parameters, and response formats through a standard OpenAPI specification. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10367</span></li>
@@ -496,7 +525,6 @@ glance</a>.</p>
 <li><span class="changelog-area">Data Upload</span>Fixed an issue where importing certain XML files failed with an uninformative error message when the file's actual encoding did not match its declared encoding. The error message now clearly indicates the encoding problem. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11205</span></li>
 <li><span class="changelog-area">Data Editor</span>Fixed an issue where the class navigator timed out on datasets with many statements, making it impossible to use the editor on large datasets. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11182</span></li>
 </ul>
-<details class="older-releases" id="older-releases"><summary>Show 55 older releases</summary>
 <h2 id="26.2.200">26.2.200<a class="headerlink" href="#26.2.200" title="Permanent link">¶</a></h2>
 <p><strong>Release date:</strong> 2026-02-18</p>
 <p><strong>Features</strong></p>
@@ -1231,6 +1259,22 @@ glance</a>.</p>
 <li>The LD-Browser does not render an image, even though an image is present in the describe result. <span class="changelog-issues" title="Issue number, to quote when you contact support">#8371</span></li>
 </ul>
 </details>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[26.3.100¶]]></title>
+        <id>https://docs.triply.cc/reference/changelog/#26.3.100</id>
+        <link href="https://docs.triply.cc/reference/changelog/#26.3.100"/>
+        <updated>2026-10-29T15:53:47.193Z</updated>
+        <content type="html"><![CDATA[<p><strong>Release date:</strong> 2026-03-04</p>
+<p><strong>Features</strong></p>
+<ul>
+<li><span class="changelog-area">API</span>Added OpenAPI descriptions for public API routes. Developers integrating with the TriplyDB API can now discover available endpoints, parameters, and response formats through a standard OpenAPI specification. <span class="changelog-issues" title="Issue number, to quote when you contact support">#10367</span></li>
+</ul>
+<p><strong>Issues fixed</strong></p>
+<ul>
+<li><span class="changelog-area">Data Upload</span>Fixed an issue where importing certain XML files failed with an uninformative error message when the file's actual encoding did not match its declared encoding. The error message now clearly indicates the encoding problem. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11205</span></li>
+<li><span class="changelog-area">Data Editor</span>Fixed an issue where the class navigator timed out on datasets with many statements, making it impossible to use the editor on large datasets. <span class="changelog-issues" title="Issue number, to quote when you contact support">#11182</span></li>
+</ul>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[26.2.200¶]]></title>
